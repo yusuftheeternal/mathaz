@@ -10,33 +10,63 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as FennlerRouteImport } from './routes/fennler'
+import { Route as FennFennIdIndexRouteImport } from './routes/fenn.$fennId.index'
+import { Route as FennFennIdImtahanRouteImport } from './routes/fenn.$fennId.imtahan'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FennlerRoute = FennlerRouteImport.update({
+  id: '/fennler',
+  path: '/fennler',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FennFennIdIndexRoute = FennFennIdIndexRouteImport.update({
+  id: '/fenn/$fennId/',
+  path: '/fenn/$fennId/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FennFennIdImtahanRoute = FennFennIdImtahanRouteImport.update({
+  id: '/fenn/$fennId/imtahan',
+  path: '/fenn/$fennId/imtahan',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/fennler': typeof FennlerRoute
+  '/fenn/$fennId/imtahan': typeof FennFennIdImtahanRoute
+  '/fenn/$fennId/': typeof FennFennIdIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/fennler': typeof FennlerRoute
+  '/fenn/$fennId/imtahan': typeof FennFennIdImtahanRoute
+  '/fenn/$fennId': typeof FennFennIdIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/fennler': typeof FennlerRoute
+  '/fenn/$fennId/imtahan': typeof FennFennIdImtahanRoute
+  '/fenn/$fennId/': typeof FennFennIdIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths: '/' | '/fennler' | '/fenn/$fennId/imtahan' | '/fenn/$fennId/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to: '/' | '/fennler' | '/fenn/$fennId/imtahan' | '/fenn/$fennId'
+  id: '__root__' | '/' | '/fennler' | '/fenn/$fennId/imtahan' | '/fenn/$fennId/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  FennlerRoute: typeof FennlerRoute
+  FennFennIdImtahanRoute: typeof FennFennIdImtahanRoute
+  FennFennIdIndexRoute: typeof FennFennIdIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +78,35 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/fennler': {
+      id: '/fennler'
+      path: '/fennler'
+      fullPath: '/fennler'
+      preLoaderRoute: typeof FennlerRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fenn/$fennId/': {
+      id: '/fenn/$fennId/'
+      path: '/fenn/$fennId'
+      fullPath: '/fenn/$fennId/'
+      preLoaderRoute: typeof FennFennIdIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fenn/$fennId/imtahan': {
+      id: '/fenn/$fennId/imtahan'
+      path: '/fenn/$fennId/imtahan'
+      fullPath: '/fenn/$fennId/imtahan'
+      preLoaderRoute: typeof FennFennIdImtahanRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  FennlerRoute: FennlerRoute,
+  FennFennIdImtahanRoute: FennFennIdImtahanRoute,
+  FennFennIdIndexRoute: FennFennIdIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

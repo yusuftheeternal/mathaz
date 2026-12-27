@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Question banks live in `src/lib/questions/<subject-id>.ts` and are registered in `src/lib/subjects.ts`; a subject without a bank renders as "coming soon". Why: adding a subject is then one data file, no new route.
+- Scoring, grading, exam sizes and time limits are pure functions in `src/lib/quiz.ts`, covered by `src/test/quiz.test.ts`. Why: the rules stay testable and out of components.
+- Exam questions are drawn randomly inside the start click handler, never during render. Why: random values at render break server rendering.
+- Colours come from tokens in `src/styles.css` (`navy`, `brand`, `success`, …); components never hard-code colours.
