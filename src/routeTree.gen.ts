@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as FennlerRouteImport } from './routes/fennler'
+import { Route as ApiAuthSplatRouteImport } from './routes/api/auth.$'
 import { Route as FennFennIdIndexRouteImport } from './routes/fenn.$fennId.index'
 import { Route as FennFennIdImtahanRouteImport } from './routes/fenn.$fennId.imtahan'
 
@@ -22,6 +23,11 @@ const IndexRoute = IndexRouteImport.update({
 const FennlerRoute = FennlerRouteImport.update({
   id: '/fennler',
   path: '/fennler',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiAuthSplatRoute = ApiAuthSplatRouteImport.update({
+  id: '/api/auth/$',
+  path: '/api/auth/$',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FennFennIdIndexRoute = FennFennIdIndexRouteImport.update({
@@ -38,12 +44,14 @@ const FennFennIdImtahanRoute = FennFennIdImtahanRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/fennler': typeof FennlerRoute
+  '/api/auth/$': typeof ApiAuthSplatRoute
   '/fenn/$fennId/imtahan': typeof FennFennIdImtahanRoute
   '/fenn/$fennId/': typeof FennFennIdIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/fennler': typeof FennlerRoute
+  '/api/auth/$': typeof ApiAuthSplatRoute
   '/fenn/$fennId/imtahan': typeof FennFennIdImtahanRoute
   '/fenn/$fennId': typeof FennFennIdIndexRoute
 }
@@ -51,20 +59,34 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/fennler': typeof FennlerRoute
+  '/api/auth/$': typeof ApiAuthSplatRoute
   '/fenn/$fennId/imtahan': typeof FennFennIdImtahanRoute
   '/fenn/$fennId/': typeof FennFennIdIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/fennler' | '/fenn/$fennId/imtahan' | '/fenn/$fennId/'
+  fullPaths:
+    | '/'
+    | '/fennler'
+    | '/api/auth/$'
+    | '/fenn/$fennId/imtahan'
+    | '/fenn/$fennId/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/fennler' | '/fenn/$fennId/imtahan' | '/fenn/$fennId'
-  id: '__root__' | '/' | '/fennler' | '/fenn/$fennId/imtahan' | '/fenn/$fennId/'
+  to:
+    '/' | '/fennler' | '/api/auth/$' | '/fenn/$fennId/imtahan' | '/fenn/$fennId'
+  id:
+    | '__root__'
+    | '/'
+    | '/fennler'
+    | '/api/auth/$'
+    | '/fenn/$fennId/imtahan'
+    | '/fenn/$fennId/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   FennlerRoute: typeof FennlerRoute
+  ApiAuthSplatRoute: typeof ApiAuthSplatRoute
   FennFennIdImtahanRoute: typeof FennFennIdImtahanRoute
   FennFennIdIndexRoute: typeof FennFennIdIndexRoute
 }
@@ -83,6 +105,13 @@ declare module '@tanstack/react-router' {
       path: '/fennler'
       fullPath: '/fennler'
       preLoaderRoute: typeof FennlerRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/auth/$': {
+      id: '/api/auth/$'
+      path: '/api/auth/$'
+      fullPath: '/api/auth/$'
+      preLoaderRoute: typeof ApiAuthSplatRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/fenn/$fennId/': {
@@ -105,6 +134,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   FennlerRoute: FennlerRoute,
+  ApiAuthSplatRoute: ApiAuthSplatRoute,
   FennFennIdImtahanRoute: FennFennIdImtahanRoute,
   FennFennIdIndexRoute: FennFennIdIndexRoute,
 }
