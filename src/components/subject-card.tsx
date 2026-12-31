@@ -1,5 +1,16 @@
 import { Link } from "@tanstack/react-router";
-import { ArrowUpRight, Atom, Calculator, FlaskConical, Languages, PenLine } from "lucide-react";
+import {
+  ArrowUpRight,
+  Atom,
+  Calculator,
+  FlaskConical,
+  Languages,
+  PenLine,
+  Landmark,
+  BookOpen,
+  Globe,
+  Code,
+} from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { getBank, type Subject, type SubjectId } from "@/lib/subjects";
 
@@ -9,6 +20,10 @@ const icons: Record<SubjectId, LucideIcon> = {
   kimya: FlaskConical,
   "azerbaycan-dili": PenLine,
   "ingilis-dili": Languages,
+  tarix: Landmark,
+  edebiyyat: BookOpen,
+  cografiya: Globe,
+  informatika: Code,
 };
 
 export function SubjectIcon({ id, className }: { id: SubjectId; className?: string }) {
