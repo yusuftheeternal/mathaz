@@ -10,6 +10,7 @@ import {
   BookOpen,
   Globe,
   Code,
+  Dna
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { getBank, type Subject, type SubjectId } from "@/lib/subjects";
@@ -24,6 +25,7 @@ const icons: Record<SubjectId, LucideIcon> = {
   edebiyyat: BookOpen,
   cografiya: Globe,
   informatika: Code,
+  biologiya: Dna,
 };
 
 export function SubjectIcon({ id, className }: { id: SubjectId; className?: string }) {
