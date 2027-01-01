@@ -8,13 +8,27 @@ export function SiteFooter() {
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:px-6 md:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)_minmax(0,1fr)]">
         <div>
           <Logo />
-          <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted-foreground">
-            Şagirdlər üçün onlayn sınaq platforması. Vaxta qarşı işlə, nəticəni dərhal gör,
-            səhvlərini izahlarla öyrən.
+          <h2 className="mt-5 font-sans text-sm font-semibold">
+            Haqqımızda
+          </h2>
+          <p className="mt-3 max-w-sm text-sm leading-relaxed text-muted-foreground">
+            Mən də sizin kimi dərslərinə hazırlaşan və gələcəyi üçün çalışan
+            bir şagirdəm.
+          </p>
+          <p className="mt-3 max-w-sm text-sm leading-relaxed text-muted-foreground">
+            Məqsədim müxtəlif fənlərdən testlər hazırlamaq, şagirdlərin
+            biliklərini yoxlamasına və imtahanlara daha yaxşı hazırlaşmasına
+            kömək etməkdir.
+          </p>
+          <p className="mt-4 text-sm font-semibold text-foreground">
+            MathAZ – Birlikdə öyrənək, birlikdə uğur qazanaq!
           </p>
         </div>
+
         <div>
-          <h2 className="font-sans text-sm font-semibold tracking-normal">Fənlər</h2>
+          <h2 className="font-sans text-sm font-semibold tracking-normal">
+            Fənlər
+          </h2>
           <ul className="mt-4 space-y-2.5 text-sm text-muted-foreground">
             {subjects.map((s) => (
               <li key={s.id}>
@@ -29,8 +43,11 @@ export function SiteFooter() {
             ))}
           </ul>
         </div>
+
         <div>
-          <h2 className="font-sans text-sm font-semibold tracking-normal">Platforma</h2>
+          <h2 className="font-sans text-sm font-semibold tracking-normal">
+            Platforma
+          </h2>
           <ul className="mt-4 space-y-2.5 text-sm text-muted-foreground">
             <li>
               <Link to="/" className="transition-colors hover:text-foreground">
@@ -38,16 +55,20 @@ export function SiteFooter() {
               </Link>
             </li>
             <li>
-              <Link to="/fennler" className="transition-colors hover:text-foreground">
+              <Link
+                to="/fennler"
+                className="transition-colors hover:text-foreground"
+              >
                 Bütün fənlər
               </Link>
             </li>
           </ul>
         </div>
       </div>
+
       <div className="border-t border-border">
         <p className="mx-auto max-w-6xl px-4 py-5 text-xs text-muted-foreground sm:px-6">
-          © 2026 Sınaqçı. Bütün hüquqlar qorunur.
+          © 2027 MathAZ. Bütün hüquqlar qorunur.
         </p>
       </div>
     </footer>

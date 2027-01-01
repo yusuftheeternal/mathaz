@@ -161,7 +161,7 @@ function Index() {
             <p className="text-sm font-semibold uppercase tracking-wider text-brand">Fənlər</p>
             <h2 className="mt-3 text-3xl font-bold sm:text-4xl">Hazırlaşmaq istədiyin fənni seç</h2>
             <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
-              Riyaziyyat üzrə sınaqlar artıq hazırdır. Digər fənlərin sualları hazırlanır.
+              Özünü yoxla, biliklərini möhkəmləndir və imtahana hazırlaş!
             </p>
           </div>
           <Button asChild variant="outline" className="self-start sm:self-auto">
