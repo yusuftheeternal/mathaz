@@ -68,7 +68,7 @@ function Index() {
           <div>
             <p className="inline-flex items-center gap-2 rounded-full border border-navy-foreground/20 bg-navy-foreground/5 px-3.5 py-1.5 text-sm font-medium text-navy-muted">
               <span className="size-2 rounded-full bg-success" aria-hidden="true" />
-              Riyaziyyat sınaqları aktivdir
+              
             </p>
             <h1 className="mt-6 text-4xl font-extrabold leading-[1.05] sm:text-5xl lg:text-6xl">
               İmtahana hazırlığın ən rahat yolu

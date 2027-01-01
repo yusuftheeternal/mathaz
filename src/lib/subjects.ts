@@ -8,6 +8,7 @@ import { ingilisDiliQuestions } from "./questions/ingilis-dili";
 import { azerbaycanDiliQuestions } from "./questions/azerbaycan-dili";
 import { edebiyyatQuestions } from "./questions/edebiyyat";
 import { cografiyaQuestions } from "./questions/cografiya";
+import { biologiyaQuestions } from "./questions/biologiya";
 export type SubjectId =
   | "riyaziyyat"
   | "fizika"
@@ -17,7 +18,8 @@ export type SubjectId =
   | "tarix"
   | "edebiyyat"
   | "cografiya"
-  | "informatika";
+  | "informatika"
+  | "biologiya";
 
 export type Subject = {
   id: SubjectId;
@@ -42,7 +44,16 @@ export const subjects: Subject[] = [
   { id: "tarix", name: "Tarix", description: "Azərbaycan və dünya tarixi." },
   { id: "edebiyyat", name: "Ədəbiyyat", description: "Azərbaycan və dünya ədəbiyyatı." },
   { id: "cografiya", name: "Coğrafiya", description: "Fiziki və iqtisadi coğrafiya." },
-  { id: "informatika", name: "İnformatika", description: "İnformasiya texnologiyaları və proqramlaşdırma." },
+    {
+    id: "informatika",
+    name: "İnformatika",
+    description: "İnformasiya texnologiyaları və proqramlaşdırma.",
+  },
+  {
+    id: "biologiya",
+    name: "Biologiya",
+    description: "Hüceyrə, canlılar aləmi, genetika və insan anatomiyası.",
+  },
 ];
 /** A subject without a bank here is shown a];s coming soon. */
 const banks: Partial<Record<SubjectId, Question[]>> = {
@@ -55,6 +66,7 @@ kimya: kimyaQuestions,
 "azerbaycan-dili": azerbaycanDiliQuestions,
 edebiyyat: edebiyyatQuestions,
 cografiya: cografiyaQuestions,
+  biologiya: biologiyaQuestions,
 };
 
 export function getSubject(id: string): Subject | undefined {
