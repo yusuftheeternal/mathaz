@@ -231,7 +231,7 @@ function Index() {
             </div>
             <Button asChild variant="onNavy" size="xl">
               <Link to="/fenn/$fennId" params={{ fennId: "riyaziyyat" }}>
-                Riyaziyyatdan başla
+                
                 <ArrowRight aria-hidden="true" />
               </Link>
             </Button>
