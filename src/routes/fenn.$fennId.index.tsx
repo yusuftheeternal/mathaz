@@ -20,9 +20,9 @@ export const Route = createFileRoute("/fenn/$fennId/")({
   },
   head: ({ loaderData }) => {
     if (!loaderData) {
-      return { meta: [{ title: "Fənn tapılmadı — Sınaqçı" }, { name: "robots", content: "noindex" }] };
+      return { meta: [{ title: "Fənn tapılmadı — MathAZ" }, { name: "robots", content: "noindex" }] };
     }
-    const title = `${loaderData.subject.name} sınaqları — Sınaqçı`;
+    const title = `${loaderData.subject.name} sınaqları — MathAZ`;
     const description = `${loaderData.subject.name} üzrə 20, 30 və 50 suallıq sınaqlar. ${loaderData.subject.description}`;
     return {
       meta: [

@@ -5,7 +5,7 @@ import { subjects } from "@/lib/subjects";
 export function SiteFooter() {
   return (
     <footer className="border-t border-border bg-secondary/60">
-      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:px-6 md:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:px-6 md:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)_minmax(0,1fr)_minmax(0,1fr)]">
         <div>
           <Logo />
           <h2 className="mt-5 font-sans text-sm font-semibold">
@@ -61,6 +61,32 @@ export function SiteFooter() {
               >
                 Bütün fənlər
               </Link>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 className="font-sans text-sm font-semibold tracking-normal">
+            Əlaqə
+          </h2>
+          <ul className="mt-4 space-y-3 text-sm text-muted-foreground">
+            <li>
+              <a
+                href="https://t.me/eudaimouna"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="transition-colors hover:text-foreground"
+              >
+                ✈️ Telegram
+              </a>
+            </li>
+            <li>
+              <a
+                href="mailto:yusifmemmedzade948@gmail.com"
+                className="transition-colors hover:text-foreground"
+              >
+                📧 Gmail
+              </a>
             </li>
           </ul>
         </div>

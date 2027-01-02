@@ -83,14 +83,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Sınaqçı — onlayn sınaq platforması" },
+      { title: "MathAZ — onlayn sınaq platforması" },
       {
         name: "description",
         content:
           "Şagirdlər üçün onlayn test platforması: 20, 30 və 50 suallıq imtahanlar, taymer, avtomatik yoxlama və izahlar.",
       },
-      { name: "author", content: "Sınaqçı" },
-      { property: "og:title", content: "Sınaqçı — onlayn sınaq platforması" },
+      { name: "author", content: "MathAZ" },
+      { property: "og:title", content: "MathAZ — onlayn sınaq platforması" },
       {
         property: "og:description",
         content: "20, 30 və 50 suallıq imtahanlar, taymer, avtomatik yoxlama və izahlar.",

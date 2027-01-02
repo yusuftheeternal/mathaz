@@ -19,7 +19,7 @@ export const Route = createFileRoute("/fenn/$fennId/imtahan")({
     return { subject };
   },
   head: ({ loaderData }) => {
-    const title = loaderData ? `${loaderData.subject.name} imtahanı — Sınaqçı` : "İmtahan — Sınaqçı";
+    const title = loaderData ? `${loaderData.subject.name} imtahanı — MathAZ` : "İmtahan — MathAZ";
     const description = "Vaxta qarşı sınaq: cavabla, bitir və nəticəni izahlarla birlikdə gör.";
     return {
       meta: [

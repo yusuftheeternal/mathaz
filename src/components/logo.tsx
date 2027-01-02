@@ -19,7 +19,7 @@ export function Logo({ className, onNavy = false }: { className?: string; onNavy
           />
         </svg>
       </span>
-      <span className="font-display text-xl font-bold tracking-tight">Sınaqçı</span>
+      <span className="font-display text-xl font-bold tracking-tight">MathAZ</span>
     </span>
   );
 }

@@ -9,13 +9,13 @@ import { getBank, subjects } from "@/lib/subjects";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Sınaqçı — şagirdlər üçün onlayn sınaq platforması" },
+      { title: "MathAZ — şagirdlər üçün onlayn sınaq platforması" },
       {
         name: "description",
         content:
           "Riyaziyyat, fizika, kimya, Azərbaycan dili və ingilis dili üzrə 20, 30 və 50 suallıq sınaqlar. Taymer, avtomatik yoxlama, bal və izahlar.",
       },
-      { property: "og:title", content: "Sınaqçı — şagirdlər üçün onlayn sınaq platforması" },
+      { property: "og:title", content: "MathAZ — şagirdlər üçün onlayn sınaq platforması" },
       {
         property: "og:description",
         content: "Vaxta qarşı işlə, nəticəni dərhal gör, səhvlərini izahlarla öyrən.",
@@ -74,7 +74,7 @@ function Index() {
               İmtahana hazırlığın ən rahat yolu
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-navy-muted">
-              Sınaqçı ilə əsl imtahan şəraitində özünü yoxla: sual sayını seç, vaxta qarşı işlə,
+              MathAZ ilə əsl imtahan şəraitində özünü yoxla: sual sayını seç, vaxta qarşı işlə,
               balını dərhal gör və səhvlərini izahlarla öyrən.
             </p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">

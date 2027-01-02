@@ -5,13 +5,13 @@ import { subjects } from "@/lib/subjects";
 export const Route = createFileRoute("/fennler")({
   head: () => ({
     meta: [
-      { title: "Fənlər — Sınaqçı" },
+      { title: "Fənlər — MathAZ" },
       {
         name: "description",
         content:
-          "Sınaqçıda riyaziyyat, fizika, kimya, Azərbaycan dili və ingilis dili bölmələri. Fənni seç və sınağa başla.",
+          "MathAZda riyaziyyat, fizika, kimya, Azərbaycan dili və ingilis dili bölmələri. Fənni seç və sınağa başla.",
       },
-      { property: "og:title", content: "Fənlər — Sınaqçı" },
+      { property: "og:title", content: "Fənlər — MathAZ" },
       {
         property: "og:description",
         content: "Riyaziyyat, fizika, kimya, Azərbaycan dili və ingilis dili üzrə sınaqlar.",

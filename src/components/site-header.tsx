@@ -9,7 +9,7 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-background/90 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6">
-        <Link to="/" aria-label="Sınaqçı — ana səhifə" className="shrink-0 text-foreground">
+        <Link to="/" aria-label="MathAZ — ana səhifə" className="shrink-0 text-foreground">
           <Logo />
         </Link>
         <nav aria-label="Əsas menyu" className="flex items-center gap-1">
